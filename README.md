@@ -4,7 +4,7 @@
  
 [LinkedIn profile](https://www.linkedin.com/in/takashinishikawa/) | [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=VefxLegAAAAJ)
  
-Most of my recent industry work (Syneos Health, 2024–2026) was proprietary client work and is not shown here. My resume summarizes it.
+Most of my recent industry work (Syneos Health, 2024–2026) was proprietary client work and is not shown here (but is summarized in my resume).
  
 ## Projects
  
